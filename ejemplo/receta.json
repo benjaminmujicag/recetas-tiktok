@@ -1,0 +1,9 @@
+{
+  "titulo": "Panqueques (prueba)",
+  "descripcion": "Ficha de prueba para revisar que la instalación funciona.",
+  "ingredientes": ["2 huevos", "250 ml de leche", "140 g de harina", "1 pizca de sal", "Mantequilla para el sartén (cantidad no indicada)", "Manjar para servir (a gusto)"],
+  "pasos": ["Bate los huevos, la leche, la harina y la sal hasta que no queden grumos.", "Calienta un sartén con un poco de mantequilla.", "Echa un cucharón de masa y cocina 1 min por lado.", "Sirve con manjar."],
+  "notas": ["Video de prueba hecho con voz sintética."],
+  "fuente": "Video de ejemplo de la skill",
+  "foto": "foto.jpg"
+}
